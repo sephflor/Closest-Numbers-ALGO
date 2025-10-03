@@ -1,1 +1,1 @@
-# Closest-Numbers-ALGO
+# Closest-Numbers-ALGO.This implementation first sorts the array, then finds the smallest difference between adjacent elements, and finally collects all pairs that have this minimum difference, efficiently solving the problem in O(n log n) time complexity due to the sorting step.
